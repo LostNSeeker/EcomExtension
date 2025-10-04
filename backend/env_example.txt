@@ -1,0 +1,21 @@
+# Nano Banana API Configuration
+NANO_BANANA_API_KEY=your_nano_banana_api_key_here
+
+# Storage Configuration
+USE_CLOUD_STORAGE=false
+STORAGE_TYPE=s3
+
+# AWS S3 Configuration (if using cloud storage)
+AWS_ACCESS_KEY_ID=your_aws_access_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret_key
+AWS_REGION=us-east-1
+S3_BUCKET_NAME=your_bucket_name
+
+# Google Cloud Storage Configuration (alternative)
+GCS_BUCKET_NAME=your_gcs_bucket_name
+GOOGLE_APPLICATION_CREDENTIALS=path/to/service-account.json
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+DEBUG=true

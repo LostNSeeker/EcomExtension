@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Virtual Try-On Extension",
+  "version": "1.0.0",
+  "description": "Try on clothes and accessories virtually using AI",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "https://your-backend-domain.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Virtual Try-On"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
